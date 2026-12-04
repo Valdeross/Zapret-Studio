@@ -1,0 +1,43 @@
+@import './styles/tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-border bg-surface p-5;
+  }
+
+  .card-elevated {
+    @apply rounded-xl border border-border bg-elevated p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)];
+  }
+
+  .btn {
+    @apply inline-flex h-9 items-center justify-center gap-2 rounded-lg border border-border bg-elevated px-3.5 text-sm font-medium text-text shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] transition-colors duration-150 ease-out hover:border-border-strong hover:bg-hover focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45;
+  }
+
+  .btn-primary {
+    @apply inline-flex h-9 items-center justify-center gap-2 rounded-lg border border-transparent bg-text px-4 text-sm font-medium text-[#111113] transition-[background-color,transform] duration-150 ease-out hover:bg-white focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45;
+  }
+
+  .btn-danger {
+    @apply inline-flex h-9 items-center justify-center gap-2 rounded-lg border border-err/25 bg-err/10 px-3.5 text-sm font-medium text-err transition-colors duration-150 ease-out hover:bg-err/15 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-err active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45;
+  }
+
+  .input {
+    @apply h-9 w-full rounded-lg border border-border bg-bg px-3 text-sm text-text placeholder:text-muted transition-colors duration-150 ease-out focus:border-border-strong focus:outline-none focus:ring-1 focus:ring-accent;
+  }
+
+  .textarea-input {
+    @apply w-full rounded-lg border border-border bg-bg p-3 text-xs text-text placeholder:text-muted transition-colors duration-150 ease-out focus:border-border-strong focus:outline-none focus:ring-1 focus:ring-accent;
+  }
+
+  .status-pill {
+    @apply inline-flex items-center gap-1.5 whitespace-nowrap rounded-md border border-border bg-elevated px-2 py-0.5 text-xs font-normal text-secondary;
+  }
+
+  .status-dot {
+    @apply inline-block h-1.5 w-1.5 shrink-0 rounded-full;
+  }
+}
